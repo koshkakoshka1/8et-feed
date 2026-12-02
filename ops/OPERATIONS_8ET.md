@@ -16,10 +16,16 @@ Last reviewed: 2026-12-02. This document distinguishes **deployed controls** fro
 - A separate daily ChatGPT automation audits Vercel logs, the Google Sheets 20-million-cell ceiling, the raw quote gap, new publications and open settlements. Changes are allowed only after a verified backup and exact bounds; no automatic deletion of populated quote history.
 - 8et.ru, /statistics, /results and the 24-item feed returned HTTP 200 on 2026-12-02.
 - The raw quote sheet had an enormous blank internal gap despite valid later rows. It was removed, leaving approximately 6.66m allocated cells in the working spreadsheet with a separate full backup.
+- The 8et.ru/results standalone production page now fetches 24-row paged JSON and a small summary rather than the >1MB complete feed; its client retains last successfully loaded results during temporary upstream failures. Production HTML and /api/site-feed?paged=1 both verified HTTP 200 on 2026-12-02.
+- A further 62,999 raw quote rows older than ~48h were verified by reading EVERY timestamp in the targeted range and then archived by copying the full workbook (backup ID 1i6NGvNGFRjvkdu2Q67WqpM7bTkTfB1gd23v0qtAz6UQ). The primary sheet was trimmed to 61,471 rows and 5,220,861 allocated cells immediately after mutation; betting results and full ledger counts remained unchanged.
+- An additional hourly ChatGPT automation performs a conservative quota/storage guard, only modifying aged raw quote rows after full independent backup and exact validation. This is supplementary resilience, not equivalent to changing the writer source.
+- ops/8et_archive_guard.gs has been committed with a published-only raw quote gate, 80% hard storage pause, 48h verified Drive gzip archive batches, manifest checksums, readback and source recheck. This module is NOT installed in the active Apps Script project; it is guarded by ops/test_archive_guard.cjs and a separate GitHub Actions syntax/behavior test.
 
 ## Critical work STILL NOT deployed — primary Apps Script ownership required
 
 The production 8ET 9.2.42 Apps Script `Code.gs` must be edited in the Apps Script project, which is not managed by the GitHub `8et-feed` repository. A backup document is NOT proof that the live source was updated.
+
+**Pending rollout:** open the live script via an authenticated Apps Script editor, make a revision backup, add the tested ops/8et_archive_guard.gs file, run e8etArchiveGuardDryRun_() once, then connect e8etQuoteShouldPersist_() ONLY around RAW observation writes and call e8etArchiveGuardTick_() at the end of the EXISTING central tick with a runtime budget. Do not wrap site prediction/settlement writes. Test one full scan, verify Telegram message receipts and results, then monitor 24h. Do not claim deployed until live code and logs prove it.
 
 **P0 storage producer fix**
 - Audit every writer to `8ET_ЛИНИЯ_30МИН` and every computed insert index. Use a single lock/central writer; never derive append positions from stale saved grid row counts or `getMaxRows()`. Re-read authoritative last content row before every write and allocate only exactly the necessary rows.
