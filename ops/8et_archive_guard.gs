@@ -95,6 +95,27 @@ function e8etRawGuardLog_(record) {
   console.log('8ET_ARCHIVE_GUARD ' + JSON.stringify(record));
 }
 
+function e8etArchiveGuardDryRun_() {
+  // Read only. Call once after integration, before enabling automatic retention.
+  var cfg = E8ET_RAW_GUARD_CONFIG;
+  var ss = SpreadsheetApp.openById(cfg.spreadsheetId);
+  var sheet = ss.getSheetByName(cfg.rawTab);
+  if (!sheet) throw new Error('RAW_SHEET_NOT_FOUND');
+  var lastRow = sheet.getLastRow();
+  if (lastRow <= 2) return {oldRows:0, lastRow:lastRow, budget:e8etRawStorageBudget_()};
+  var n = Math.min(cfg.maxRowsPerRun, lastRow-2);
+  var ages = sheet.getRange(2,1,n,1).getValues();
+  var cutoff = Date.now() - cfg.keepHours * 3600000;
+  var oldRows = 0;
+  for (var i=0; i<ages.length; i++) {
+    var t = e8etRawGuardTime_(ages[i][0]);
+    if (!isFinite(t) || t >= cutoff) break;
+    oldRows++;
+  }
+  return {oldRows:oldRows, retainedMinimumHours:cfg.keepHours,
+          lastRow:lastRow, budget:e8etRawStorageBudget_(), mode:'READ_ONLY'};
+}
+
 function e8etArchiveGuardTick_() {
   var cfg = E8ET_RAW_GUARD_CONFIG;
   var lock = LockService.getScriptLock();
@@ -156,7 +177,7 @@ function e8etArchiveGuardTick_() {
       throw new Error('ARCHIVE_READBACK_CHECKSUM_FAILED');
     var manifest = {
       format:'8et-archive-manifest-v1', spreadsheetId:cfg.spreadsheetId,
-      tab:cfg.rawTab, fileId:file.getId(), gzipSha256:srcHash,
+      tab:cfg.rawTab, fileId:file.getId(), gzipSha256:storedHash,
       rawJsonSha256:digest, rowCount:count,
       oldestTime:String(values[0][0]), newestTime:new Date(lastTs).toISOString(),
       createdAt:new Date().toISOString()
@@ -167,7 +188,8 @@ function e8etArchiveGuardTick_() {
       folder.createFile(manifestName, JSON.stringify(manifest), MimeType.PLAIN_TEXT);
     var storedManifest = JSON.parse(manifestFile.getBlob().getDataAsString());
     if (storedManifest.rawJsonSha256 !== digest ||
-        storedManifest.rowCount !== count || storedManifest.fileId !== file.getId())
+        storedManifest.rowCount !== count || storedManifest.fileId !== file.getId() ||
+        storedManifest.gzipSha256 !== storedHash)
       throw new Error('ARCHIVE_MANIFEST_MISMATCH');
     if (tab.getLastRow() !== initialLast)
       throw new Error('WRITER_CHANGED_LAST_ROW_ABORT_NO_DELETE');
