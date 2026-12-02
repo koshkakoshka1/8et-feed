@@ -22,6 +22,7 @@ CHECKS = [
     ("robots", "/robots.txt", "text", "User-agent:"),
     ("sitemap", "/sitemap.xml", "text", "<sitemap"),
     ("paged_feed", "/api/site-feed?paged=1", "paged", None),
+    ("feed_summary", "/api/site-feed?mode=summary", "summary", None),
     ("feed_health", "/api/feed-health", "health", None),
 ]
 
@@ -55,6 +56,8 @@ def check(item):
         if kind == "html":
             if "text/html" not in content_type or expected not in body or "viewport" not in body:
                 raise ValueError("HTML page lacks its required content or mobile viewport")
+            if name == "results" and "/api/site-feed?paged=1" not in body:
+                raise ValueError("results page reverted to heavy non-paged feed")
         elif kind == "text":
             if expected not in body:
                 raise ValueError("required public text missing")
@@ -75,6 +78,15 @@ def check(item):
                 raise ValueError(f"feed snapshot stale by {int(seconds)}s")
             return {"name": name, "ok": True, "seconds": round(time.monotonic()-begin, 2),
                     "details": f"cards={len(rows)}, asOf={feed.get('asOf')}, source={str(feed.get('source'))[:40]}"}
+        elif kind == "summary":
+            summary = json.loads(body)
+            if summary.get("live") is not True or not isinstance(summary.get("summary"), dict):
+                raise ValueError("summary API is not live or has no totals")
+            totals = summary["summary"]
+            if not all(isinstance(totals.get(x), (int, float)) and totals[x] >= 0 for x in ("total", "wins", "losses", "pending")):
+                raise ValueError("summary has invalid totals")
+            if totals["wins"] + totals["losses"] + totals["pending"] > totals["total"]:
+                raise ValueError("inconsistent summary counts")
         elif kind == "health":
             health = json.loads(body)
             if health.get("configured") is not True or health.get("needsExecUrl") is True or health.get("secretExposed") is True:
