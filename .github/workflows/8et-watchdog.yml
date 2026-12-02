@@ -1,0 +1,28 @@
+name: 8ET 24-7 availability watchdog
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/8et-watchdog.yml'
+      - 'ops/8et_watchdog.py'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: 8et-availability-watchdog
+  cancel-in-progress: false
+jobs:
+  public-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout reviewed source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check public production endpoints and report incident
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u ops/8et_watchdog.py
