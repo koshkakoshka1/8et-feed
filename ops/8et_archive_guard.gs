@@ -16,6 +16,7 @@
  * Do not wrap published predictions or settlement writes in the raw quote gate.
  * Call the guard once per existing central cycle; never create a second trigger.
  */
+var E8ET_RAW_BUDGET_CACHE_ = null;
 var E8ET_RAW_GUARD_CONFIG = Object.freeze({
   spreadsheetId: '1gkMvl_6dc-L2M63QV6vz9zB3QXA6ab4ooBut0mT7P8g',
   rawTab: '8ET_ЛИНИЯ_30МИН',
@@ -49,7 +50,8 @@ function e8etQuoteShouldPersist_(item) {
       !item.selectionId || !item.quoteTime) return false;
   var quote = Number(item.quote);
   if (!isFinite(quote) || quote <= 1) return false;
-  return !e8etRawStorageBudget_().pauseRaw;
+  if (!E8ET_RAW_BUDGET_CACHE_) E8ET_RAW_BUDGET_CACHE_ = e8etRawStorageBudget_();
+  return !E8ET_RAW_BUDGET_CACHE_.pauseRaw;
 }
 
 function e8etRawGuardTime_(value) {
@@ -130,7 +132,7 @@ function e8etArchiveGuardTick_() {
     if (values.length !== count) throw new Error('ARCHIVE_ROW_COUNT_CHANGED');
     var payload = JSON.stringify({
       format:'8et-raw-quotes-v1', spreadsheetId:cfg.spreadsheetId,
-      sheet:cfg.rawTab, columns:header, archivedAt:new Date().toISOString(),
+      sheet:cfg.rawTab, columns:header,
       firstRow:2, rowCount:count, rows:values
     });
     var digest = e8etRawGuardHex_(Utilities.computeDigest(
@@ -149,7 +151,8 @@ function e8etArchiveGuardTick_() {
       Utilities.DigestAlgorithm.SHA_256, originalBytes));
     var storedHash = e8etRawGuardHex_(Utilities.computeDigest(
       Utilities.DigestAlgorithm.SHA_256, storedBytes));
-    if (srcHash !== storedHash || !storedBytes.length)
+    var recovered = Utilities.ungzip(file.getBlob()).getDataAsString();
+    if (!storedBytes.length || recovered !== payload)
       throw new Error('ARCHIVE_READBACK_CHECKSUM_FAILED');
     var manifest = {
       format:'8et-archive-manifest-v1', spreadsheetId:cfg.spreadsheetId,
@@ -168,10 +171,11 @@ function e8etArchiveGuardTick_() {
       throw new Error('ARCHIVE_MANIFEST_MISMATCH');
     if (tab.getLastRow() !== initialLast)
       throw new Error('WRITER_CHANGED_LAST_ROW_ABORT_NO_DELETE');
-    var currentHead = tab.getRange(2,1,1,cols).getValues()[0]
-      .map(e8etRawGuardJsonValue_);
-    if (JSON.stringify(currentHead) !== JSON.stringify(values[0]))
-      throw new Error('SOURCE_HEAD_CHANGED_ABORT_NO_DELETE');
+    var sourceNow = tab.getRange(2,1,count,cols).getValues().map(function(row) {
+      return row.map(e8etRawGuardJsonValue_);
+    });
+    if (JSON.stringify(sourceNow) !== JSON.stringify(values))
+      throw new Error('SOURCE_CHANGED_ABORT_NO_DELETE');
     tab.deleteRows(2, count);
     var report = {ok:true,archived:count,archiveFileId:file.getId(),
                   manifestId:manifestFile.getId(),digest:digest.slice(0,24),
