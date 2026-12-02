@@ -1,5 +1,7 @@
 name: 8ET residential network diagnostics
 on:
+  schedule:
+    - cron: '19 7 * * *'
   workflow_dispatch:
   push:
     paths:
