@@ -17,7 +17,7 @@ UTC = dt.timezone.utc
 
 CHECKS = [
     ("homepage", "/", "html", "Прогнозы на спорт"),
-    ("statistics", "/statistics", "html", "Статистика прогнозов"),
+    ("statistics", "/statistics", "html", "<h1>Статистика</h1>"),
     ("results", "/results", "html", "Результаты прогнозов"),
     ("robots", "/robots.txt", "text", "User-agent:"),
     ("sitemap", "/sitemap.xml", "text", "<sitemap"),
