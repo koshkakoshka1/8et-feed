@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "day": "2026-12-30",
+  "verified_at": "2026-12-29T21:26:00Z",
+  "events": [
+    {
+      "id": "KHL:WC902414",
+      "sport": "ice_hockey",
+      "league": "КХЛ",
+      "match": "Автомобилист — Металлург",
+      "event_at": "2026-12-30T14:00:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.hc-avto.ru/calendar/?month=all&road=1&team=1",
+        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+      ]
+    },
+    {
+      "id": "KHL:WC902417",
+      "sport": "ice_hockey",
+      "league": "КХЛ",
+      "match": "Локомотив — Ак Барс",
+      "event_at": "2026-12-30T16:30:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.ak-bars.ru/news/28682",
+        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+      ]
+    },
+    {
+      "id": "WTC-2026-12-30:EDITORIAL",
+      "sport": "biathlon",
+      "league": "World Team Challenge",
+      "match": "Рождественская гонка по биатлону",
+      "event_at": "2026-12-30T17:15:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.biathlon-aufschalke.de/"
+      ]
+    },
+    {
+      "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
+      "sport": "tennis",
+      "league": "Six Kings Slam",
+      "match": "Джокович — Музетти (финал)",
+      "event_at": "2026-12-30T18:00:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
+        "https://www.spa.gov.sa/en/N2767084"
+      ]
+    },
+    {
+      "id": "PL:2026-12-30:MUN-SUN",
+      "sport": "football",
+      "league": "АПЛ",
+      "match": "Манчестер Юнайтед — Сандерленд",
+      "event_at": "2026-12-30T19:30:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+      ]
+    },
+    {
+      "id": "ESPN:401879194",
+      "sport": "football",
+      "league": "АПЛ",
+      "match": "Астон Вилла — Ливерпуль",
+      "event_at": "2026-12-30T20:15:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+      ]
+    }
+  ]
+}
