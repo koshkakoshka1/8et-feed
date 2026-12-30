@@ -130,10 +130,11 @@
         "market": "Победа в матче",
         "selection": "Lorenzo Musetti",
         "odds": 2.2,
-        "status": "OPEN"
+        "status": "WIN",
+        "settled_at": "2026-12-30T23:30:41Z"
       },
       "result": null,
-      "updated_at": "2026-12-30T17:28:07.409Z"
+      "updated_at": "2026-12-30T23:45:33.587Z"
     },
     {
       "day": "2026-12-30",
