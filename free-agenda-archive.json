@@ -27,8 +27,12 @@
         }
       ],
       "prediction": null,
-      "result": null,
-      "updated_at": "2026-12-30T06:03:23Z"
+      "result": {
+        "text": "Автомобилист — Металлург 4:2, основное время.",
+        "source": "https://video.khl.ru/events/3001815/",
+        "verified_at": "2026-12-30T17:16:17.367Z"
+      },
+      "updated_at": "2026-12-30T17:16:17.367Z"
     },
     {
       "day": "2026-12-30",
