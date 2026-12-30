@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "KHL:WC902414",
+      "sport": "ice_hockey",
+      "league": "КХЛ",
+      "match": "Автомобилист — Металлург",
+      "event_at": "2026-12-30T14:00:00Z",
+      "sources": [
+        "https://www.hc-avto.ru/news/10811/",
+        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+      ],
+      "path": "/matches/khl/avtomobilist-metallurg-2026-12-30",
+      "reuse": false,
+      "sections": [
+        {
+          "title": "Матч КХЛ",
+          "text": "«Автомобилист» принимает магнитогорский «Металлург» в Екатеринбурге. Клуб подтвердил начало в 19:00 по местному времени, это 17:00 МСК. В календаре КХЛ встреча имеет номер 438."
+        },
+        {
+          "title": "Что важно для анализа",
+          "text": "Перед выбором исхода сравниваем очную результативность и свежую форму, проверяем стартового вратаря, спецбригады и котировку. Рынок на основное время отличается от результата с учётом овертайма и буллитов."
+        }
+      ],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    },
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "KHL:WC902417",
+      "sport": "ice_hockey",
+      "league": "КХЛ",
+      "match": "Локомотив — Ак Барс",
+      "event_at": "2026-12-30T16:30:00Z",
+      "sources": [
+        "https://www.ak-bars.ru/news/28682",
+        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+      ],
+      "path": "/matches/khl/lokomotiv-ak-bars-2026-12-30",
+      "reuse": false,
+      "sections": [
+        {
+          "title": "Матч КХЛ",
+          "text": "Ярославский «Локомотив» принимает казанский «Ак Барс». В официальном календаре лиги встреча №441 назначена на 19:30 МСК."
+        },
+        {
+          "title": "Что важно для анализа",
+          "text": "На темп хоккейного матча влияют количество бросков, удаления и игра в большинстве. Для прогноза по тоталу учитывается точная линия и правила расчёта. Итог за 60 минут и окончательный счёт после овертайма нельзя смешивать."
+        }
+      ],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    },
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "WTC-2026-12-30:EDITORIAL",
+      "sport": "biathlon",
+      "league": "World Team Challenge",
+      "match": "Рождественская гонка по биатлону",
+      "event_at": "2026-12-30T17:15:00Z",
+      "sources": [
+        "https://www.biathlon-aufschalke.de/live-event"
+      ],
+      "path": "/matches/biathlon/world-team-challenge-2026-12-30",
+      "reuse": false,
+      "sections": [
+        {
+          "title": "Формат Рождественской гонки",
+          "text": "В World Team Challenge участвуют десять смешанных команд. Организатор назначил масс-старт на 20:15 МСК, а гонку преследования на 21:10 МСК. Соревнования проходят на VELTINS-Arena в Гельзенкирхене."
+        },
+        {
+          "title": "Что важно для анализа",
+          "text": "Результат зависит не только от скорости на дистанции, но и от точности стрельбы, состава пары и отрыва перед преследованием. Масс-старт и преследование рассчитываются отдельно, если линия не предусматривает общий зачёт соревнования."
+        }
+      ],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    },
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
+      "sport": "tennis",
+      "league": "Six Kings Slam",
+      "match": "Джокович — Музетти (финал)",
+      "event_at": "2026-12-30T18:00:00Z",
+      "sources": [
+        "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+      ],
+      "path": "/matches/tennis/djokovic-musetti-2026-12-30",
+      "reuse": false,
+      "sections": [
+        {
+          "title": "Путь к финалу Six Kings Slam",
+          "text": "Лоренцо Музетти обыграл Даниила Медведева в первом матче, затем Карлоса Алькараса. Новак Джокович вышел в финал после победы над Александром Зверевым. Финал выставочного турнира в Эр-Рияде запланирован на 21:00 МСК после матча за третье место."
+        },
+        {
+          "title": "Что важно для анализа",
+          "text": "Учитываем формат выставочного турнира, качество подачи, реализацию брейк-пойнтов и нагрузку предыдущих встреч. Выставочный формат нельзя напрямую приравнивать к матчам ATP, а выбор рынка требует проверки правил и свежей линии."
+        }
+      ],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    },
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "PL:2026-12-30:MUN-SUN",
+      "sport": "football",
+      "league": "АПЛ",
+      "match": "Манчестер Юнайтед — Сандерленд",
+      "event_at": "2026-12-30T19:30:00Z",
+      "sources": [
+        "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+      ],
+      "path": "/matches/epl/401879188",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    },
+    {
+      "day": "2026-12-30",
+      "message_id": 420,
+      "published_at": "2026-12-30T06:03:23Z",
+      "id": "ESPN:401879194",
+      "sport": "football",
+      "league": "АПЛ",
+      "match": "Астон Вилла — Ливерпуль",
+      "event_at": "2026-12-30T20:15:00Z",
+      "sources": [
+        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+      ],
+      "path": "/matches/epl/401879194",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-30T06:03:23Z"
+    }
+  ]
+}
