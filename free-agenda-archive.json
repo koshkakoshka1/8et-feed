@@ -92,8 +92,12 @@
         }
       ],
       "prediction": null,
-      "result": null,
-      "updated_at": "2026-12-30T06:03:23Z"
+      "result": {
+        "text": "Норвегия: Мартэ Кракстад Юхансен — Стурла Холм Легрейд. Победа в масс-старте и гонке преследования, общий результат 34:12,1; Франция — вторая (+18,7 с), Финляндия — третья (+38 с).",
+        "source": "https://www.biathlonworld.com/de/news/laegreid-johansen-win-biathlon-auf-schalke-2026/1EFpNAtqONx76MGm23Ztj7",
+        "verified_at": "2026-12-30T20:16:04.419Z"
+      },
+      "updated_at": "2026-12-30T20:16:04.419Z"
     },
     {
       "day": "2026-12-30",
