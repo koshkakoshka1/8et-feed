@@ -142,9 +142,17 @@
       "path": "/matches/epl/401879188",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7065",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-30T18:35:14Z",
+        "market": "Тотал голов — основное время",
+        "selection": "Меньше 2.5",
+        "odds": 2.1,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-30T06:03:23Z"
+      "updated_at": "2026-12-30T18:39:06.427Z"
     },
     {
       "day": "2026-12-30",
@@ -161,9 +169,17 @@
       "path": "/matches/epl/401879194",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7066",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-30T18:35:21Z",
+        "market": "Тотал голов — основное время",
+        "selection": "Меньше 3.5",
+        "odds": 1.8,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-30T06:03:23Z"
+      "updated_at": "2026-12-30T18:39:06.427Z"
     }
   ]
 }
