@@ -23,7 +23,15 @@
     {
       "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
       "event_at": "2026-12-30T18:00:00Z",
-      "native": null
+      "native": {
+        "fixture": "206993296",
+        "sport": "tennis",
+        "league": "Six Kings Slam",
+        "home": "Lorenzo Musetti",
+        "away": "Novak Djokovic",
+        "start": "2026-12-30T18:00:00.000Z",
+        "source": "https://moviodds.com/odds"
+      }
     },
     {
       "id": "PL:2026-12-30:MUN-SUN",
