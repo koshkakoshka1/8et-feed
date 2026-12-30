@@ -133,8 +133,12 @@
         "status": "WIN",
         "settled_at": "2026-12-30T23:30:41Z"
       },
-      "result": null,
-      "updated_at": "2026-12-30T23:45:33.587Z"
+      "result": {
+        "text": "Музетти — Джокович 6:2, 5:7, 7:6. Победитель финала — Лоренцо Музетти.",
+        "source": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
+        "verified_at": "2026-12-30T23:55:13.457Z"
+      },
+      "updated_at": "2026-12-30T23:55:13.457Z"
     },
     {
       "day": "2026-12-30",
@@ -193,8 +197,12 @@
         "status": "LOSS",
         "settled_at": "2026-12-30T22:20:32Z"
       },
-      "result": null,
-      "updated_at": "2026-12-30T22:47:06.925Z"
+      "result": {
+        "text": "Астон Вилла — Ливерпуль 2:5, основное время.",
+        "source": "https://www.avfc.co.uk/news/2026/december/30/report-aston-villa-liverpool-premier-league/",
+        "verified_at": "2026-12-30T23:55:13.457Z"
+      },
+      "updated_at": "2026-12-30T23:55:13.457Z"
     }
   ]
 }
