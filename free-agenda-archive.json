@@ -157,10 +157,15 @@
         "market": "Тотал голов — основное время",
         "selection": "Меньше 2.5",
         "odds": 2.1,
-        "status": "OPEN"
+        "status": "WIN",
+        "settled_at": "2026-12-30T22:20:32Z"
       },
-      "result": null,
-      "updated_at": "2026-12-30T18:39:06.427Z"
+      "result": {
+        "text": "Манчестер Юнайтед — Сандерленд 2:0, основное время.",
+        "source": "https://www.manutd.com/en/news/report-manchester-united-2-sunderland-0",
+        "verified_at": "2026-12-30T22:47:06.925Z"
+      },
+      "updated_at": "2026-12-30T22:47:06.925Z"
     },
     {
       "day": "2026-12-30",
@@ -184,10 +189,11 @@
         "market": "Тотал голов — основное время",
         "selection": "Меньше 3.5",
         "odds": 1.8,
-        "status": "OPEN"
+        "status": "LOSS",
+        "settled_at": "2026-12-30T22:20:32Z"
       },
       "result": null,
-      "updated_at": "2026-12-30T18:39:06.427Z"
+      "updated_at": "2026-12-30T22:47:06.925Z"
     }
   ]
 }
