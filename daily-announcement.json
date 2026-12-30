@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": "2026-12-30",
-  "verified_at": "2026-12-29T21:26:00Z",
+  "verified_at": "2026-12-30T06:02:36.859Z",
   "events": [
     {
       "id": "KHL:WC902414",
@@ -11,7 +11,7 @@
       "event_at": "2026-12-30T14:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.hc-avto.ru/calendar/?month=all&road=1&team=1",
+        "https://www.hc-avto.ru/news/10811/",
         "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
       ]
     },
@@ -35,7 +35,7 @@
       "event_at": "2026-12-30T17:15:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.biathlon-aufschalke.de/"
+        "https://www.biathlon-aufschalke.de/live-event"
       ]
     },
     {
@@ -46,8 +46,7 @@
       "event_at": "2026-12-30T18:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026",
-        "https://www.spa.gov.sa/en/N2767084"
+        "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
       ]
     },
     {
