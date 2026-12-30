@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "day": "2026-12-30",
+  "channel": "@tg8et",
+  "message_id": 420,
+  "published_at": "2026-12-30T06:03:23Z",
+  "events": [
+    {
+      "id": "KHL:WC902414",
+      "event_at": "2026-12-30T14:00:00Z",
+      "native": null
+    },
+    {
+      "id": "KHL:WC902417",
+      "event_at": "2026-12-30T16:30:00Z",
+      "native": null
+    },
+    {
+      "id": "WTC-2026-12-30:EDITORIAL",
+      "event_at": "2026-12-30T17:15:00Z",
+      "native": null
+    },
+    {
+      "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
+      "event_at": "2026-12-30T18:00:00Z",
+      "native": null
+    },
+    {
+      "id": "PL:2026-12-30:MUN-SUN",
+      "event_at": "2026-12-30T19:30:00Z",
+      "native": null
+    },
+    {
+      "id": "ESPN:401879194",
+      "event_at": "2026-12-30T20:15:00Z",
+      "native": null
+    }
+  ]
+}
