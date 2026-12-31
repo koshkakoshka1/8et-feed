@@ -8,32 +8,184 @@
     {
       "id": "nhl-401893037",
       "event_at": "2026-12-31T19:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "tampa bay lightning",
+          "tampa bay",
+          "tb lightning",
+          "tbl",
+          "тампа бэй лайтнинг",
+          "тампа бэй"
+        ],
+        "away": [
+          "montreal canadiens",
+          "montreal",
+          "mtl canadiens",
+          "mtl",
+          "монреаль канадиенс",
+          "монреаль"
+        ],
+        "source": "https://www.nhl.com/lightning/news/nuts-bolts-new-years-eve-showdown-dec-31-2026"
+      }
     },
     {
       "id": "nhl-401893038",
       "event_at": "2026-12-31T19:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "columbus blue jackets",
+          "columbus",
+          "cbj",
+          "cbj blue jackets",
+          "коламбус блю джекетс",
+          "коламбус"
+        ],
+        "away": [
+          "washington capitals",
+          "washington",
+          "wsh capitals",
+          "wsh",
+          "вашингтон кэпиталз",
+          "вашингтон"
+        ],
+        "source": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026"
+      }
     },
     {
       "id": "nba-401910227",
       "event_at": "2026-12-31T20:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "atlanta hawks",
+          "atl hawks",
+          "atlanta",
+          "atl",
+          "атланта хавкс",
+          "атланта"
+        ],
+        "away": [
+          "milwaukee bucks",
+          "mil bucks",
+          "milwaukee",
+          "mil",
+          "милуоки бакс",
+          "милуоки"
+        ],
+        "source": "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026"
+      }
     },
     {
       "id": "nba-401910230",
       "event_at": "2026-12-31T21:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "minnesota timberwolves",
+          "min timberwolves",
+          "minnesota",
+          "min",
+          "миннесота тимбервулвз",
+          "миннесота"
+        ],
+        "away": [
+          "denver nuggets",
+          "den nuggets",
+          "denver",
+          "den",
+          "денвер наггетс",
+          "денвер"
+        ],
+        "source": "https://www.nba.com/game/0022600481"
+      }
     },
     {
       "id": "nhl-401891812",
       "event_at": "2026-12-31T23:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "utah mammoth",
+          "utah",
+          "uta mammoth",
+          "uth mammoth",
+          "utah hockey club",
+          "юта маммот",
+          "юта"
+        ],
+        "away": [
+          "colorado avalanche",
+          "col avalanche",
+          "colorado",
+          "col",
+          "колорадо эвеланш",
+          "колорадо"
+        ],
+        "source": "https://www.nhl.com/events/nhl-winter-classic/2026-27/faq"
+      }
     },
     {
       "id": "nba-401910232",
       "event_at": "2027-01-01T01:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "new orleans pelicans",
+          "no pelicans",
+          "nop pelicans",
+          "new orleans",
+          "nop",
+          "нью орлеан пеликанс",
+          "нью орлеан"
+        ],
+        "away": [
+          "los angeles lakers",
+          "la lakers",
+          "lal lakers",
+          "lal",
+          "лос анджелес лейкерс",
+          "лейкерс"
+        ],
+        "source": "https://www.nba.com/pelicans/game/0022600483-lakers-vs-pelicans-new-orleans-la-12-31-2026/event-details"
+      }
     }
   ]
 }
