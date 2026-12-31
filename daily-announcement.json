@@ -1,74 +1,78 @@
 {
   "version": 1,
-  "day": "2026-12-30",
-  "verified_at": "2026-12-30T06:02:36.859Z",
+  "day": "2026-12-31",
+  "verified_at": "2026-12-31T09:19:49.082Z",
+  "agenda_only": true,
   "events": [
     {
-      "id": "KHL:WC902414",
+      "id": "nhl-401893037",
       "sport": "ice_hockey",
-      "league": "КХЛ",
-      "match": "Автомобилист — Металлург",
-      "event_at": "2026-12-30T14:00:00Z",
+      "league": "НХЛ",
+      "match": "Тампа-Бэй — Монреаль",
+      "event_at": "2026-12-31T19:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.hc-avto.ru/news/10811/",
-        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+        "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-preview-december-31-2026",
+        "https://www.nhl.com/canadiens/news/lines-and-defense-pairings-at-practice-dec-30-2026"
       ]
     },
     {
-      "id": "KHL:WC902417",
+      "id": "nhl-401893038",
       "sport": "ice_hockey",
-      "league": "КХЛ",
-      "match": "Локомотив — Ак Барс",
-      "event_at": "2026-12-30T16:30:00Z",
+      "league": "НХЛ",
+      "match": "Коламбус — Вашингтон",
+      "event_at": "2026-12-31T19:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.ak-bars.ru/news/28682",
-        "https://www.khl.ru/documents/KHL_calendar_2026-2027_regular.pdf#page=15"
+        "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026",
+        "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule"
       ]
     },
     {
-      "id": "WTC-2026-12-30:EDITORIAL",
-      "sport": "biathlon",
-      "league": "World Team Challenge",
-      "match": "Рождественская гонка по биатлону",
-      "event_at": "2026-12-30T17:15:00Z",
+      "id": "nba-401910227",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Атланта — Милуоки",
+      "event_at": "2026-12-31T20:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.biathlon-aufschalke.de/live-event"
+        "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026"
       ]
     },
     {
-      "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
-      "sport": "tennis",
-      "league": "Six Kings Slam",
-      "match": "Джокович — Музетти (финал)",
-      "event_at": "2026-12-30T18:00:00Z",
+      "id": "nba-401910230",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Миннесота — Денвер",
+      "event_at": "2026-12-31T21:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+        "https://www.nba.com/schedule/timberwolves",
+        "https://www.nba.com/game/0022600481"
       ]
     },
     {
-      "id": "PL:2026-12-30:MUN-SUN",
-      "sport": "football",
-      "league": "АПЛ",
-      "match": "Манчестер Юнайтед — Сандерленд",
-      "event_at": "2026-12-30T19:30:00Z",
+      "id": "nhl-401891812",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Юта — Колорадо (Зимняя классика)",
+      "event_at": "2026-12-31T23:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.premierleague.com/en/news/4809617/preview-sunderland-travel-to-old-trafford"
+        "https://www.nhl.com/news/fans-invited-to-greet-utah-mammoth-colorado-avalanche-at-winter-classic-arrival",
+        "https://www.nhl.com/events/nhl-winter-classic/2026-27/faq"
       ]
     },
     {
-      "id": "ESPN:401879194",
-      "sport": "football",
-      "league": "АПЛ",
-      "match": "Астон Вилла — Ливерпуль",
-      "event_at": "2026-12-30T20:15:00Z",
+      "id": "nba-401910232",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Нью-Орлеан — Лейкерс",
+      "event_at": "2027-01-01T01:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-premier-league-matchweek-18-fixtures-including-aston-villa-v-liverpool"
+        "https://www.nba.com/pelicans/game/0022600483-lakers-vs-pelicans-new-orleans-la-12-31-2026/event-details",
+        "https://www.nba.com/game/lal-vs-nop-0022600483"
       ]
     }
   ]
