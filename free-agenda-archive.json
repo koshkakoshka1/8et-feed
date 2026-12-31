@@ -275,9 +275,17 @@
       "path": "/matches/nba/401910227",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7098",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-31T19:00:57Z",
+        "market": "Тотал очков — с учётом ОТ",
+        "selection": "Меньше 228.5",
+        "odds": 1.8928571428571428,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-31T09:22:41Z"
+      "updated_at": "2026-12-31T19:12:08.262Z"
     },
     {
       "day": "2026-12-31",
@@ -295,9 +303,17 @@
       "path": "/matches/nba/401910230",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7099",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-31T19:01:05Z",
+        "market": "Тотал очков — с учётом ОТ",
+        "selection": "Меньше 230.5",
+        "odds": 1.925925925925926,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-31T09:22:41Z"
+      "updated_at": "2026-12-31T19:12:08.262Z"
     },
     {
       "day": "2026-12-31",
