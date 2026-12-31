@@ -8,7 +8,15 @@
     {
       "id": "nhl-401893037",
       "event_at": "2026-12-31T19:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207040566",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "TB Lightning",
+        "away": "MTL Canadiens",
+        "start": "2026-12-31T19:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -38,7 +46,15 @@
     {
       "id": "nhl-401893038",
       "event_at": "2026-12-31T19:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207040569",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "CLB Blue Jackets",
+        "away": "WAS Capitals",
+        "start": "2026-12-31T19:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -128,7 +144,15 @@
     {
       "id": "nhl-401891812",
       "event_at": "2026-12-31T23:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207040578",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "UTA Mammoth",
+        "away": "COL Avalanche",
+        "start": "2026-12-31T23:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
