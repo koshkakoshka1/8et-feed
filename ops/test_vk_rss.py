@@ -34,8 +34,51 @@ class FeedTest(unittest.TestCase):
         self.assertEqual(stage(self.doc, feed, self.now), (feed, "slot_used"))
 
     def test_stale_and_early(self):
-        for delta in [-1, 16, 1440]:
+        for delta in [-1, 60, 1440]:
             self.assertEqual(stage(self.doc, EMPTY, self.now+timedelta(minutes=delta))[0], EMPTY)
+
+    def test_delay_crossing_hour_cannot_duplicate(self):
+        feed, _ = stage(self.doc, EMPTY, self.now)
+        later = self.now + timedelta(minutes=30)
+        self.assertEqual(stage(self.doc, feed, later), (feed, "already_in_feed"))
+        self.row["id"] = "mock-002"
+        self.row["text"] = self.row["text"].replace("Тест А", "Тест В")
+        self.assertEqual(stage(self.doc, feed, later), (feed, "slot_used"))
+        self.assertEqual(stage(self.doc, EMPTY, later)[1], "rss_ready_wall_unverified")
+        self.assertEqual(stage(self.doc, EMPTY, self.now + timedelta(minutes=59))[1],
+                         "rss_ready_wall_unverified")
+
+    def test_stale_source_still_blocked_on_delayed_run(self):
+        self.row["verified_at"] = "2026-12-30T10:15:00Z"
+        self.assertEqual(stage(self.doc, EMPTY, self.now)[1], "rss_ready_wall_unverified")
+        with self.assertRaisesRegex(Invalid, "stale_verification"):
+            stage(self.doc, EMPTY, self.now + timedelta(minutes=30))
+
+    def test_midnight_and_new_year(self):
+        self.doc["day"] = "2026-12-31"
+        self.slot["slot"] = 20
+        now = moscow("2026-12-31T17:44:00Z")
+        self.row.update(event_at="2026-12-31T21:00:00Z", verified_at="2026-12-31T17:40:00Z")
+        with self.assertRaisesRegex(Invalid, "invalid_copy"):
+            stage(self.doc, EMPTY, now)
+        self.row["text"] = self.row["text"].replace("30.12 в 22:00", "01.01 в 00:00")
+        feed, status = stage(self.doc, EMPTY, now)
+        self.assertEqual(status, "rss_ready_wall_unverified")
+        self.assertIn("01.01 в 00:00", ET.fromstring(feed).findtext("channel/item/description"))
+        self.assertEqual(stage(self.doc, EMPTY, now + timedelta(days=1))[1], "queue_not_today")
+        self.row["event_at"] = "2027-01-01T06:00:00Z"
+        with self.assertRaisesRegex(Invalid, "not_upcoming"):
+            stage(self.doc, EMPTY, now)
+
+    def test_next_day_game_and_minimum_lead(self):
+        self.row["event_at"] = "2026-12-31T02:30:00Z"
+        self.row["text"] = self.row["text"].replace("30.12 в 22:00", "31.12 в 05:30")
+        self.assertEqual(stage(self.doc, EMPTY, self.now)[1], "rss_ready_wall_unverified")
+        self.row["event_at"] = "2026-12-30T13:30:00Z"
+        self.row["text"] = self.row["text"].replace("31.12 в 05:30", "30.12 в 16:30")
+        self.assertEqual(stage(self.doc, EMPTY, self.now)[1], "rss_ready_wall_unverified")
+        with self.assertRaisesRegex(Invalid, "not_upcoming"):
+            stage(self.doc, EMPTY, self.now + timedelta(minutes=30))
 
     def test_reject_bad_inputs(self):
         for field, value in [("sources", ["https://nhl.com.example.org/test"]),

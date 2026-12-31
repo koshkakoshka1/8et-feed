@@ -48,8 +48,18 @@ def official(url):
             and any(host == d or host.endswith("." + d) for d in SOURCES))
 
 
+def active_slot(now):
+    """Bucket a delayed run and its publication timestamp into the same MSK slot."""
+    for hour in SLOTS:
+        scheduled = now.replace(hour=hour, minute=44, second=0, microsecond=0)
+        if scheduled <= now < scheduled + timedelta(hours=1):
+            return hour
+    return None
+
+
 def select(doc, now):
-    if now.hour not in SLOTS or now.minute < 44:
+    target = active_slot(now)
+    if target is None:
         return None, "outside_slot"
     require(doc.get("version") == 1, "wrong_queue_version")
     require(set(doc) == {"version", "day", "items"} and 1 <= len(doc["items"]) <= 3,
@@ -75,7 +85,7 @@ def select(doc, now):
             require(key not in events and identity not in matches, "duplicate_fixture")
             events.add(key)
             matches.add(identity)
-            if slot == now.hour and r["route"] == "vk":
+            if slot == target and r["route"] == "vk":
                 selected = r
     return (selected, "ready") if selected else (None, "no_vk_row")
 
@@ -100,8 +110,10 @@ def render(row, now):
             and 2 <= len(row["league"]) <= 100 and 2 <= len(row["match"]) <= 200,
             "invalid_match")
     start, checked = moscow(row["event_at"]), moscow(row["verified_at"])
-    require(row["status"] == "UPCOMING" and start.date() == now.date()
-            and start - now >= timedelta(minutes=25), "not_upcoming_today")
+    # The queue day is the publication date. A night game can cross midnight.
+    next_morning = (now + timedelta(days=1)).replace(hour=SLOTS[0], minute=0, second=0, microsecond=0)
+    require(row["status"] == "UPCOMING" and start < next_morning
+            and timedelta(minutes=25) <= start - now <= timedelta(days=1), "not_upcoming")
     require(timedelta(0) <= now - checked <= timedelta(minutes=150), "stale_verification")
     require(re.fullmatch(r"[a-z0-9_-]{2,80}", row["id"])
             and re.fullmatch(r"[a-z0-9_-]{2,30}", row["key"]), "invalid_event_id")
@@ -150,7 +162,7 @@ def stage(doc, prior, now):
             return prior, "already_in_feed"
         if stamp.date() == now.date():
             today += 1
-            if stamp.hour == now.hour or old.findtext("title") == title:
+            if active_slot(stamp) == active_slot(now) or old.findtext("title") == title:
                 return prior, "slot_used"
     if today >= 3:
         return prior, "daily_limit"
@@ -189,4 +201,6 @@ if __name__ == "__main__":
     if args.write and result != original:
         FEED.write_bytes(result)
         require(FEED.read_bytes() == result, "write_mismatch")
-    print(status, "write" if args.write else "dry_run")
+    print(status, ("rss_changed" if result != original else "unchanged") if args.write else "dry_run")
+    if args.write and status in {"queue_not_today", "no_vk_row"}:
+        print("::warning::8ET SEO has no current VK row. The RSS feed has not changed.")

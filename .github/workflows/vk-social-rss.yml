@@ -10,6 +10,8 @@ on:
   schedule:
     # 09:44 / 15:44 / 20:44 Moscow. Includes queue updates with [skip ci].
     - cron: '44 6,12,17 * * *'
+    # One fallback check 30 minutes later. Both checks use the same slot and GUID.
+    - cron: '14 7,13,18 * * *'
   workflow_dispatch:
 
 permissions:
