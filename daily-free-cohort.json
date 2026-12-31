@@ -84,7 +84,15 @@
     {
       "id": "nba-401910227",
       "event_at": "2026-12-31T20:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207045078",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "ATL Hawks",
+        "away": "MIL Bucks",
+        "start": "2026-12-31T20:10:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
@@ -114,7 +122,15 @@
     {
       "id": "nba-401910230",
       "event_at": "2026-12-31T21:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207045090",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "MIN Timberwolves",
+        "away": "DEN Nuggets",
+        "start": "2026-12-31T21:10:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
@@ -183,7 +199,15 @@
     {
       "id": "nba-401910232",
       "event_at": "2027-01-01T01:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207045101",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "NO Pelicans",
+        "away": "LA Lakers",
+        "start": "2027-01-01T01:10:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
