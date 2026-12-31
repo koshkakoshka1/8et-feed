@@ -284,10 +284,11 @@
         "market": "Тотал очков — с учётом ОТ",
         "selection": "Меньше 228.5",
         "odds": 1.8928571428571428,
-        "status": "OPEN"
+        "status": "LOSS",
+        "settled_at": "2026-12-31T23:08:09Z"
       },
       "result": null,
-      "updated_at": "2026-12-31T19:12:08.262Z"
+      "updated_at": "2026-12-31T23:19:00Z"
     },
     {
       "day": "2026-12-31",
@@ -333,9 +334,17 @@
       "path": "/matches/nhl/401891812",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7102",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-31T22:55:32Z",
+        "market": "Тотал шайб — с учётом ОТ",
+        "selection": "Больше 6.5",
+        "odds": 1.8695652173913042,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-31T09:22:41Z"
+      "updated_at": "2026-12-31T23:19:00Z"
     },
     {
       "day": "2026-12-31",
