@@ -220,9 +220,17 @@
       "path": "/matches/nhl/401893037",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7097",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-31T18:57:56Z",
+        "market": "Тотал шайб — с учётом ОТ",
+        "selection": "Больше 5.5",
+        "odds": 1.8771929824561404,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-31T09:22:41Z"
+      "updated_at": "2026-12-31T19:00:03.486Z"
     },
     {
       "day": "2026-12-31",
@@ -240,9 +248,17 @@
       "path": "/matches/nhl/401893038",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7096",
+        "visibility": "FREE_SENT",
+        "published_at": "2026-12-31T18:57:50Z",
+        "market": "Тотал шайб — с учётом ОТ",
+        "selection": "Больше 6.5",
+        "odds": 1.819672131147541,
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2026-12-31T09:22:41Z"
+      "updated_at": "2026-12-31T19:00:03.486Z"
     },
     {
       "day": "2026-12-31",
