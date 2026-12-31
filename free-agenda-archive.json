@@ -203,6 +203,125 @@
         "verified_at": "2026-12-30T23:55:13.457Z"
       },
       "updated_at": "2026-12-30T23:55:13.457Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nhl-401893037",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Тампа-Бэй — Монреаль",
+      "event_at": "2026-12-31T19:00:00Z",
+      "sources": [
+        "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-preview-december-31-2026",
+        "https://www.nhl.com/canadiens/news/lines-and-defense-pairings-at-practice-dec-30-2026"
+      ],
+      "path": "/matches/nhl/401893037",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nhl-401893038",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Коламбус — Вашингтон",
+      "event_at": "2026-12-31T19:00:00Z",
+      "sources": [
+        "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026",
+        "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule"
+      ],
+      "path": "/matches/nhl/401893038",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nba-401910227",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Атланта — Милуоки",
+      "event_at": "2026-12-31T20:00:00Z",
+      "sources": [
+        "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026"
+      ],
+      "path": "/matches/nba/401910227",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nba-401910230",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Миннесота — Денвер",
+      "event_at": "2026-12-31T21:00:00Z",
+      "sources": [
+        "https://www.nba.com/schedule/timberwolves",
+        "https://www.nba.com/game/0022600481"
+      ],
+      "path": "/matches/nba/401910230",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nhl-401891812",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Юта — Колорадо (Зимняя классика)",
+      "event_at": "2026-12-31T23:00:00Z",
+      "sources": [
+        "https://www.nhl.com/news/fans-invited-to-greet-utah-mammoth-colorado-avalanche-at-winter-classic-arrival",
+        "https://www.nhl.com/events/nhl-winter-classic/2026-27/faq"
+      ],
+      "path": "/matches/nhl/401891812",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2026-12-31",
+      "message_id": 421,
+      "published_at": "2026-12-31T09:22:41Z",
+      "id": "nba-401910232",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Нью-Орлеан — Лейкерс",
+      "event_at": "2027-01-01T01:00:00Z",
+      "sources": [
+        "https://www.nba.com/pelicans/game/0022600483-lakers-vs-pelicans-new-orleans-la-12-31-2026/event-details",
+        "https://www.nba.com/game/lal-vs-nop-0022600483"
+      ],
+      "path": "/matches/nba/401910232",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2026-12-31T09:22:41Z"
     }
   ]
 }
