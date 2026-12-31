@@ -1,63 +1,39 @@
 {
   "version": 1,
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "channel": "@tg8et",
-  "message_id": 420,
-  "published_at": "2026-12-30T06:03:23Z",
+  "message_id": 421,
+  "published_at": "2026-12-31T09:22:41Z",
   "events": [
     {
-      "id": "KHL:WC902414",
-      "event_at": "2026-12-30T14:00:00Z",
+      "id": "nhl-401893037",
+      "event_at": "2026-12-31T19:00:00Z",
       "native": null
     },
     {
-      "id": "KHL:WC902417",
-      "event_at": "2026-12-30T16:30:00Z",
+      "id": "nhl-401893038",
+      "event_at": "2026-12-31T19:00:00Z",
       "native": null
     },
     {
-      "id": "WTC-2026-12-30:EDITORIAL",
-      "event_at": "2026-12-30T17:15:00Z",
+      "id": "nba-401910227",
+      "event_at": "2026-12-31T20:00:00Z",
       "native": null
     },
     {
-      "id": "SIX-KINGS-SLAM-2026:FINAL:EDITORIAL",
-      "event_at": "2026-12-30T18:00:00Z",
-      "native": {
-        "fixture": "206993296",
-        "sport": "tennis",
-        "league": "Six Kings Slam",
-        "home": "Lorenzo Musetti",
-        "away": "Novak Djokovic",
-        "start": "2026-12-30T18:00:00.000Z",
-        "source": "https://moviodds.com/odds"
-      }
+      "id": "nba-401910230",
+      "event_at": "2026-12-31T21:00:00Z",
+      "native": null
     },
     {
-      "id": "PL:2026-12-30:MUN-SUN",
-      "event_at": "2026-12-30T19:30:00Z",
-      "native": {
-        "fixture": "206330113",
-        "sport": "soccer",
-        "league": "England Premier League",
-        "home": "Man Utd",
-        "away": "Sunderland",
-        "start": "2026-12-30T19:30:00.000Z",
-        "source": "https://moviodds.com/odds"
-      }
+      "id": "nhl-401891812",
+      "event_at": "2026-12-31T23:00:00Z",
+      "native": null
     },
     {
-      "id": "ESPN:401879194",
-      "event_at": "2026-12-30T20:15:00Z",
-      "native": {
-        "fixture": "206330117",
-        "sport": "soccer",
-        "league": "England Premier League",
-        "home": "Aston Villa",
-        "away": "Liverpool",
-        "start": "2026-12-30T20:15:00.000Z",
-        "source": "https://moviodds.com/odds"
-      }
+      "id": "nba-401910232",
+      "event_at": "2027-01-01T01:00:00Z",
+      "native": null
     }
   ]
 }
