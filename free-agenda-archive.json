@@ -227,10 +227,11 @@
         "market": "Тотал шайб — с учётом ОТ",
         "selection": "Больше 5.5",
         "odds": 1.8771929824561404,
-        "status": "OPEN"
+        "status": "LOSS",
+        "settled_at": "2026-12-31T22:06:55Z"
       },
       "result": null,
-      "updated_at": "2026-12-31T19:00:03.486Z"
+      "updated_at": "2026-12-31T22:30:25Z"
     },
     {
       "day": "2026-12-31",
@@ -255,10 +256,11 @@
         "market": "Тотал шайб — с учётом ОТ",
         "selection": "Больше 6.5",
         "odds": 1.819672131147541,
-        "status": "OPEN"
+        "status": "WIN",
+        "settled_at": "2026-12-31T22:06:55Z"
       },
       "result": null,
-      "updated_at": "2026-12-31T19:00:03.486Z"
+      "updated_at": "2026-12-31T22:30:25Z"
     },
     {
       "day": "2026-12-31",
