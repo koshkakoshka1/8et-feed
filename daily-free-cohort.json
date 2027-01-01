@@ -8,7 +8,15 @@
     {
       "id": "nhl-401893042",
       "event_at": "2027-01-01T19:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207091986",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "NSH Predators",
+        "away": "FLA Panthers",
+        "start": "2027-01-01T19:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -38,7 +46,15 @@
     {
       "id": "nhl-401893043",
       "event_at": "2027-01-01T20:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207091989",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "CHI Blackhawks",
+        "away": "BOS Bruins",
+        "start": "2027-01-01T20:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -68,7 +84,15 @@
     {
       "id": "nba-401910235",
       "event_at": "2027-01-01T22:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207094058",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "WAS Wizards",
+        "away": "SA Spurs",
+        "start": "2027-01-01T22:10:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
@@ -101,7 +125,15 @@
     {
       "id": "nhl-401893046",
       "event_at": "2027-01-01T23:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207091999",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "PIT Penguins",
+        "away": "MIN Wild",
+        "start": "2027-01-01T23:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -131,7 +163,15 @@
     {
       "id": "nba-401910238",
       "event_at": "2027-01-02T01:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207094068",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "MIL Bucks",
+        "away": "PHI 76ers",
+        "start": "2027-01-02T01:10:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
@@ -163,7 +203,15 @@
     {
       "id": "nba-401910239",
       "event_at": "2027-01-02T01:30:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207094074",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "HOU Rockets",
+        "away": "DAL Mavericks",
+        "start": "2027-01-02T01:40:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
