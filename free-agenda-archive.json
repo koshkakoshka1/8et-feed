@@ -313,10 +313,15 @@
         "market": "Тотал очков — с учётом ОТ",
         "selection": "Меньше 230.5",
         "odds": 1.925925925925926,
-        "status": "OPEN"
+        "status": "LOSS",
+        "settled_at": "2027-01-01T07:02:16.000Z"
       },
-      "result": null,
-      "updated_at": "2026-12-31T19:12:08.262Z"
+      "result": {
+        "text": "Миннесота — Денвер 114:123 (основное время)",
+        "source": "https://www.nba.com/nuggets/news/nuggets-bounce-back-with-win-over-timberwolves",
+        "verified_at": "2027-01-01T07:44:56.427Z"
+      },
+      "updated_at": "2027-01-01T07:44:56.427Z"
     },
     {
       "day": "2026-12-31",
@@ -341,10 +346,15 @@
         "market": "Тотал шайб — с учётом ОТ",
         "selection": "Больше 6.5",
         "odds": 1.8695652173913042,
-        "status": "OPEN"
+        "status": "LOSS",
+        "settled_at": "2027-01-01T07:02:16.000Z"
       },
-      "result": null,
-      "updated_at": "2026-12-31T23:19:00Z"
+      "result": {
+        "text": "Юта — Колорадо 2:1 (основное время)",
+        "source": "https://www.nhl.com/avalanche/news/game-recap-12-31-26",
+        "verified_at": "2027-01-01T07:44:56.427Z"
+      },
+      "updated_at": "2027-01-01T07:44:56.427Z"
     },
     {
       "day": "2026-12-31",
