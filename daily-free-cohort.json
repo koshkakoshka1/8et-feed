@@ -1,239 +1,39 @@
 {
   "version": 1,
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "channel": "@tg8et",
-  "message_id": 421,
-  "published_at": "2026-12-31T09:22:41Z",
+  "message_id": 422,
+  "published_at": "2027-01-01T06:00:19Z",
   "events": [
     {
-      "id": "nhl-401893037",
-      "event_at": "2026-12-31T19:00:00Z",
-      "native": {
-        "fixture": "207040566",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "TB Lightning",
-        "away": "MTL Canadiens",
-        "start": "2026-12-31T19:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "ice_hockey",
-        "league": [
-          "nhl",
-          "usa nhl",
-          "nhl usa"
-        ],
-        "home": [
-          "tampa bay lightning",
-          "tampa bay",
-          "tb lightning",
-          "tbl",
-          "тампа бэй лайтнинг",
-          "тампа бэй"
-        ],
-        "away": [
-          "montreal canadiens",
-          "montreal",
-          "mtl canadiens",
-          "mtl",
-          "монреаль канадиенс",
-          "монреаль"
-        ],
-        "source": "https://www.nhl.com/lightning/news/nuts-bolts-new-years-eve-showdown-dec-31-2026"
-      }
+      "id": "nhl-401893042",
+      "event_at": "2027-01-01T19:00:00Z",
+      "native": null
     },
     {
-      "id": "nhl-401893038",
-      "event_at": "2026-12-31T19:00:00Z",
-      "native": {
-        "fixture": "207040569",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "CLB Blue Jackets",
-        "away": "WAS Capitals",
-        "start": "2026-12-31T19:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "ice_hockey",
-        "league": [
-          "nhl",
-          "usa nhl",
-          "nhl usa"
-        ],
-        "home": [
-          "columbus blue jackets",
-          "columbus",
-          "cbj",
-          "cbj blue jackets",
-          "коламбус блю джекетс",
-          "коламбус"
-        ],
-        "away": [
-          "washington capitals",
-          "washington",
-          "wsh capitals",
-          "wsh",
-          "вашингтон кэпиталз",
-          "вашингтон"
-        ],
-        "source": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026"
-      }
+      "id": "nhl-401893043",
+      "event_at": "2027-01-01T20:00:00Z",
+      "native": null
     },
     {
-      "id": "nba-401910227",
-      "event_at": "2026-12-31T20:00:00Z",
-      "native": {
-        "fixture": "207045078",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "ATL Hawks",
-        "away": "MIL Bucks",
-        "start": "2026-12-31T20:10:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "basketball",
-        "league": [
-          "nba",
-          "usa nba",
-          "nba usa"
-        ],
-        "home": [
-          "atlanta hawks",
-          "atl hawks",
-          "atlanta",
-          "atl",
-          "атланта хавкс",
-          "атланта"
-        ],
-        "away": [
-          "milwaukee bucks",
-          "mil bucks",
-          "milwaukee",
-          "mil",
-          "милуоки бакс",
-          "милуоки"
-        ],
-        "source": "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026"
-      }
+      "id": "nba-401910235",
+      "event_at": "2027-01-01T22:00:00Z",
+      "native": null
     },
     {
-      "id": "nba-401910230",
-      "event_at": "2026-12-31T21:00:00Z",
-      "native": {
-        "fixture": "207045090",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "MIN Timberwolves",
-        "away": "DEN Nuggets",
-        "start": "2026-12-31T21:10:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "basketball",
-        "league": [
-          "nba",
-          "usa nba",
-          "nba usa"
-        ],
-        "home": [
-          "minnesota timberwolves",
-          "min timberwolves",
-          "minnesota",
-          "min",
-          "миннесота тимбервулвз",
-          "миннесота"
-        ],
-        "away": [
-          "denver nuggets",
-          "den nuggets",
-          "denver",
-          "den",
-          "денвер наггетс",
-          "денвер"
-        ],
-        "source": "https://www.nba.com/game/0022600481"
-      }
+      "id": "nhl-401893046",
+      "event_at": "2027-01-01T23:00:00Z",
+      "native": null
     },
     {
-      "id": "nhl-401891812",
-      "event_at": "2026-12-31T23:00:00Z",
-      "native": {
-        "fixture": "207040578",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "UTA Mammoth",
-        "away": "COL Avalanche",
-        "start": "2026-12-31T23:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "ice_hockey",
-        "league": [
-          "nhl",
-          "usa nhl",
-          "nhl usa"
-        ],
-        "home": [
-          "utah mammoth",
-          "utah",
-          "uta mammoth",
-          "uth mammoth",
-          "utah hockey club",
-          "юта маммот",
-          "юта"
-        ],
-        "away": [
-          "colorado avalanche",
-          "col avalanche",
-          "colorado",
-          "col",
-          "колорадо эвеланш",
-          "колорадо"
-        ],
-        "source": "https://www.nhl.com/events/nhl-winter-classic/2026-27/faq"
-      }
+      "id": "nba-401910238",
+      "event_at": "2027-01-02T01:00:00Z",
+      "native": null
     },
     {
-      "id": "nba-401910232",
-      "event_at": "2027-01-01T01:00:00Z",
-      "native": {
-        "fixture": "207045101",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "NO Pelicans",
-        "away": "LA Lakers",
-        "start": "2027-01-01T01:10:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "basketball",
-        "league": [
-          "nba",
-          "usa nba",
-          "nba usa"
-        ],
-        "home": [
-          "new orleans pelicans",
-          "no pelicans",
-          "nop pelicans",
-          "new orleans",
-          "nop",
-          "нью орлеан пеликанс",
-          "нью орлеан"
-        ],
-        "away": [
-          "los angeles lakers",
-          "la lakers",
-          "lal lakers",
-          "lal",
-          "лос анджелес лейкерс",
-          "лейкерс"
-        ],
-        "source": "https://www.nba.com/pelicans/game/0022600483-lakers-vs-pelicans-new-orleans-la-12-31-2026/event-details"
-      }
+      "id": "nba-401910239",
+      "event_at": "2027-01-02T01:30:00Z",
+      "native": null
     }
   ]
 }
