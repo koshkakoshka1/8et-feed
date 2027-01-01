@@ -8,32 +8,187 @@
     {
       "id": "nhl-401893042",
       "event_at": "2027-01-01T19:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "nashville predators",
+          "nsh predators",
+          "nashville",
+          "nsh",
+          "нэшвилл предаторз",
+          "нэшвилл"
+        ],
+        "away": [
+          "florida panthers",
+          "fla panthers",
+          "florida",
+          "fla",
+          "флорида пантерз",
+          "флорида"
+        ],
+        "source": "https://www.nhl.com/scores/2027-01-01"
+      }
     },
     {
       "id": "nhl-401893043",
       "event_at": "2027-01-01T20:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "chicago blackhawks",
+          "chi blackhawks",
+          "chicago",
+          "chi",
+          "чикаго блэкхокс",
+          "чикаго"
+        ],
+        "away": [
+          "boston bruins",
+          "bos bruins",
+          "boston",
+          "bos",
+          "бостон брюинз",
+          "бостон"
+        ],
+        "source": "https://www.nhl.com/scores/2027-01-01"
+      }
     },
     {
       "id": "nba-401910235",
       "event_at": "2027-01-01T22:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "washington wizards",
+          "was wizards",
+          "wsh wizards",
+          "washington",
+          "was",
+          "wsh",
+          "вашингтон уизардс",
+          "вашингтон"
+        ],
+        "away": [
+          "san antonio spurs",
+          "sa spurs",
+          "sas spurs",
+          "san antonio",
+          "sas",
+          "сан антонио сперс",
+          "сан антонио"
+        ],
+        "source": "https://www.nba.com/wizards/game/0022600486-spurs-vs-wizards-washington-dc-01-01-2027/event-details"
+      }
     },
     {
       "id": "nhl-401893046",
       "event_at": "2027-01-01T23:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "ice_hockey",
+        "league": [
+          "nhl",
+          "usa nhl",
+          "nhl usa"
+        ],
+        "home": [
+          "pittsburgh penguins",
+          "pit penguins",
+          "pittsburgh",
+          "pit",
+          "питтсбург пингвинз",
+          "питтсбург"
+        ],
+        "away": [
+          "minnesota wild",
+          "min wild",
+          "minnesota",
+          "min",
+          "миннесота уайлд",
+          "миннесота"
+        ],
+        "source": "https://www.nhl.com/scores/2027-01-01"
+      }
     },
     {
       "id": "nba-401910238",
       "event_at": "2027-01-02T01:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "milwaukee bucks",
+          "mil bucks",
+          "milwaukee",
+          "mil",
+          "милуоки бакс",
+          "милуоки"
+        ],
+        "away": [
+          "philadelphia 76ers",
+          "phi 76ers",
+          "philadelphia sixers",
+          "phi sixers",
+          "philadelphia",
+          "phi",
+          "филадельфия 76ерс",
+          "филадельфия"
+        ],
+        "source": "https://www.nba.com/game/phi-vs-mil-0022600489"
+      }
     },
     {
       "id": "nba-401910239",
       "event_at": "2027-01-02T01:30:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "basketball",
+        "league": [
+          "nba",
+          "usa nba",
+          "nba usa"
+        ],
+        "home": [
+          "houston rockets",
+          "hou rockets",
+          "houston",
+          "hou",
+          "хьюстон рокетс",
+          "хьюстон"
+        ],
+        "away": [
+          "dallas mavericks",
+          "dal mavericks",
+          "dallas",
+          "dal",
+          "даллас маверикс",
+          "даллас"
+        ],
+        "source": "https://www.nba.com/game/DAL-vs-HOU-0022600490"
+      }
     }
   ]
 }
