@@ -365,6 +365,125 @@
       "prediction": null,
       "result": null,
       "updated_at": "2026-12-31T09:22:41Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nhl-401893042",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Нэшвилл — Флорида",
+      "event_at": "2027-01-01T19:00:00Z",
+      "sources": [
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/panthers/player/matthew-tkachuk-8479314/home"
+      ],
+      "path": "/matches/nhl/401893042",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nhl-401893043",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Чикаго — Бостон",
+      "event_at": "2027-01-01T20:00:00Z",
+      "sources": [
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/blackhawks/player/roman-kantserov-8484390/home"
+      ],
+      "path": "/matches/nhl/401893043",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nba-401910235",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Вашингтон — Сан-Антонио",
+      "event_at": "2027-01-01T22:00:00Z",
+      "sources": [
+        "https://www.nba.com/wizards/game/0022600486-spurs-vs-wizards-washington-dc-01-01-2027/event-details"
+      ],
+      "path": "/matches/nba/401910235",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nhl-401893046",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Питтсбург — Миннесота",
+      "event_at": "2027-01-01T23:00:00Z",
+      "sources": [
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/penguins/tickets/single-game-tickets"
+      ],
+      "path": "/matches/nhl/401893046",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nba-401910238",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Милуоки — Филадельфия",
+      "event_at": "2027-01-02T01:00:00Z",
+      "sources": [
+        "https://www.nba.com/game/phi-vs-mil-0022600489",
+        "https://www.nba.com/sixers/schedule"
+      ],
+      "path": "/matches/nba/401910238",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
+    },
+    {
+      "day": "2027-01-01",
+      "message_id": 422,
+      "published_at": "2027-01-01T06:00:19Z",
+      "id": "nba-401910239",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Хьюстон — Даллас",
+      "event_at": "2027-01-02T01:30:00Z",
+      "sources": [
+        "https://www.nba.com/game/DAL-vs-HOU-0022600490",
+        "https://www.nba.com/mavs/game/0022600490-mavericks-vs-rockets-houston-tx-01-01-2027"
+      ],
+      "path": "/matches/nba/401910239",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-01T06:00:19Z"
     }
   ]
 }
