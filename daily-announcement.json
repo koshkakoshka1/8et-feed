@@ -1,78 +1,78 @@
 {
   "version": 1,
-  "day": "2026-12-31",
-  "verified_at": "2026-12-31T09:19:49.082Z",
+  "day": "2027-01-01",
+  "verified_at": "2027-01-01T05:33:00Z",
   "agenda_only": true,
   "events": [
     {
-      "id": "nhl-401893037",
+      "id": "nhl-401893042",
       "sport": "ice_hockey",
       "league": "НХЛ",
-      "match": "Тампа-Бэй — Монреаль",
-      "event_at": "2026-12-31T19:00:00Z",
+      "match": "Нэшвилл — Флорида",
+      "event_at": "2027-01-01T19:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-preview-december-31-2026",
-        "https://www.nhl.com/canadiens/news/lines-and-defense-pairings-at-practice-dec-30-2026"
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/panthers/player/matthew-tkachuk-8479314/home"
       ]
     },
     {
-      "id": "nhl-401893038",
+      "id": "nhl-401893043",
       "sport": "ice_hockey",
       "league": "НХЛ",
-      "match": "Коламбус — Вашингтон",
-      "event_at": "2026-12-31T19:00:00Z",
+      "match": "Чикаго — Бостон",
+      "event_at": "2027-01-01T20:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-preview-december-31-2026",
-        "https://www.nhl.com/capitals/news/capitals-announce-2026-27-regular-season-schedule"
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/blackhawks/player/roman-kantserov-8484390/home"
       ]
     },
     {
-      "id": "nba-401910227",
+      "id": "nba-401910235",
       "sport": "basketball",
       "league": "НБА",
-      "match": "Атланта — Милуоки",
-      "event_at": "2026-12-31T20:00:00Z",
+      "match": "Вашингтон — Сан-Антонио",
+      "event_at": "2027-01-01T22:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nba.com/hawks/game/0022600478-bucks-vs-hawks-atlanta-ga-12-31-2026"
+        "https://www.nba.com/wizards/game/0022600486-spurs-vs-wizards-washington-dc-01-01-2027/event-details"
       ]
     },
     {
-      "id": "nba-401910230",
-      "sport": "basketball",
-      "league": "НБА",
-      "match": "Миннесота — Денвер",
-      "event_at": "2026-12-31T21:00:00Z",
-      "status": "UPCOMING",
-      "sources": [
-        "https://www.nba.com/schedule/timberwolves",
-        "https://www.nba.com/game/0022600481"
-      ]
-    },
-    {
-      "id": "nhl-401891812",
+      "id": "nhl-401893046",
       "sport": "ice_hockey",
       "league": "НХЛ",
-      "match": "Юта — Колорадо (Зимняя классика)",
-      "event_at": "2026-12-31T23:00:00Z",
+      "match": "Питтсбург — Миннесота",
+      "event_at": "2027-01-01T23:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nhl.com/news/fans-invited-to-greet-utah-mammoth-colorado-avalanche-at-winter-classic-arrival",
-        "https://www.nhl.com/events/nhl-winter-classic/2026-27/faq"
+        "https://www.nhl.com/scores/2027-01-01",
+        "https://www.nhl.com/penguins/tickets/single-game-tickets"
       ]
     },
     {
-      "id": "nba-401910232",
+      "id": "nba-401910238",
       "sport": "basketball",
       "league": "НБА",
-      "match": "Нью-Орлеан — Лейкерс",
-      "event_at": "2027-01-01T01:00:00Z",
+      "match": "Милуоки — Филадельфия",
+      "event_at": "2027-01-02T01:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nba.com/pelicans/game/0022600483-lakers-vs-pelicans-new-orleans-la-12-31-2026/event-details",
-        "https://www.nba.com/game/lal-vs-nop-0022600483"
+        "https://www.nba.com/game/phi-vs-mil-0022600489",
+        "https://www.nba.com/sixers/schedule"
+      ]
+    },
+    {
+      "id": "nba-401910239",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Хьюстон — Даллас",
+      "event_at": "2027-01-02T01:30:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.nba.com/game/DAL-vs-HOU-0022600490",
+        "https://www.nba.com/mavs/game/0022600490-mavericks-vs-rockets-houston-tx-01-01-2027"
       ]
     }
   ]
