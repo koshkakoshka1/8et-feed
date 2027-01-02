@@ -8,82 +8,17 @@
     {
       "id": "epl-401878728",
       "event_at": "2027-01-02T12:30:00Z",
-      "native": null,
-      "identity": {
-        "sport": "soccer",
-        "league": [
-          "premier league",
-          "england premier league",
-          "epl",
-          "england - premier league",
-          "апл"
-        ],
-        "home": [
-          "brighton and hove albion",
-          "brighton & hove albion",
-          "brighton",
-          "брайтон"
-        ],
-        "away": [
-          "manchester united",
-          "man utd",
-          "man united",
-          "манчестер юнайтед"
-        ],
-        "source": "https://www.premierleague.com/en/match/2645378/brighton-and-hove-albion-vs-manchester-united"
-      }
+      "native": null
     },
     {
       "id": "laliga-401882754",
       "event_at": "2027-01-02T20:00:00Z",
-      "native": null,
-      "identity": {
-        "sport": "soccer",
-        "league": [
-          "la liga",
-          "laliga",
-          "spain la liga",
-          "spain - la liga",
-          "ла лига"
-        ],
-        "home": [
-          "rcd espanyol",
-          "espanyol",
-          "espanyol barcelona",
-          "эспаньол"
-        ],
-        "away": [
-          "fc barcelona",
-          "barcelona",
-          "барселона"
-        ],
-        "source": "https://www.laliga.com/en-ES/clubs/rcd-espanyol/next-matches"
-      }
+      "native": null
     },
     {
       "id": "ligue1-401876363",
       "event_at": "2027-01-02T20:00:00Z",
-      "native": null,
-      "identity": {
-        "sport": "soccer",
-        "league": [
-          "ligue 1",
-          "france ligue 1",
-          "france - ligue 1",
-          "лига 1"
-        ],
-        "home": [
-          "as monaco",
-          "monaco",
-          "монако"
-        ],
-        "away": [
-          "ogc nice",
-          "nice",
-          "ницца"
-        ],
-        "source": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
-      }
+      "native": null
     },
     {
       "id": "nhl-401893049",
@@ -103,8 +38,8 @@
           "tampa bay",
           "tb",
           "tbl",
-          "тампа-бэй лайтнинг",
-          "тампа-бэй"
+          "тампа бэй лайтнинг",
+          "тампа бэй"
         ],
         "away": [
           "buffalo sabres",
