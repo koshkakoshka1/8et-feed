@@ -620,9 +620,17 @@
       "path": "/matches/nhl/401893049",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7132",
+        "published_at": "2027-01-02T07:01:08.000Z",
+        "market": "Тотал шайб — с учётом ОТ",
+        "selection": "Больше 6.5",
+        "odds": 2.09,
+        "visibility": "FREE_SENT",
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2027-01-02T06:05:42Z"
+      "updated_at": "2027-01-02T07:15:30.911Z"
     },
     {
       "day": "2027-01-02",
@@ -640,9 +648,17 @@
       "path": "/matches/nhl/401893050",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7131",
+        "published_at": "2027-01-02T07:01:00.000Z",
+        "market": "Тотал шайб — с учётом ОТ",
+        "selection": "Больше 6.5",
+        "odds": 2.12,
+        "visibility": "FREE_SENT",
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2027-01-02T06:05:42Z"
+      "updated_at": "2027-01-02T07:15:30.911Z"
     },
     {
       "day": "2027-01-02",
@@ -659,9 +675,17 @@
       "path": "/matches/nba/401910248",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7130",
+        "published_at": "2027-01-02T07:00:51.000Z",
+        "market": "Тотал очков — с учётом ОТ",
+        "selection": "Меньше 225.5",
+        "odds": 1.925925925925926,
+        "visibility": "FREE_SENT",
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2027-01-02T06:05:42Z"
+      "updated_at": "2027-01-02T07:15:30.911Z"
     }
   ]
 }
