@@ -23,7 +23,15 @@
     {
       "id": "nhl-401893049",
       "event_at": "2027-01-03T00:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207143777",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "TB Lightning",
+        "away": "BUF Sabres",
+        "start": "2027-01-03T00:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -55,7 +63,15 @@
     {
       "id": "nhl-401893050",
       "event_at": "2027-01-03T00:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207143791",
+        "sport": "ice_hockey",
+        "league": "NHL",
+        "home": "WAS Capitals",
+        "away": "OTT Senators",
+        "start": "2027-01-03T00:07:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -87,7 +103,15 @@
     {
       "id": "nba-401910248",
       "event_at": "2027-01-03T01:30:00Z",
-      "native": null,
+      "native": {
+        "fixture": "207139310",
+        "sport": "basketball",
+        "league": "NBA",
+        "home": "GS Warriors",
+        "away": "BKN Nets",
+        "start": "2027-01-03T01:40:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "basketball",
         "league": [
