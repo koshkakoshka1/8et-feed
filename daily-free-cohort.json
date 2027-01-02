@@ -59,7 +59,15 @@
     {
       "id": "ligue1-401876363",
       "event_at": "2027-01-02T20:00:00Z",
-      "native": null,
+      "native": {
+        "fixture": "205495442",
+        "sport": "soccer",
+        "league": "France Ligue 1",
+        "home": "Monaco",
+        "away": "Nice",
+        "start": "2027-01-02T20:00:00.000Z",
+        "source": "https://moviodds.com/odds"
+      },
       "identity": {
         "sport": "soccer",
         "league": [
