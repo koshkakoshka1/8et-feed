@@ -547,6 +547,121 @@
       },
       "result": null,
       "updated_at": "2027-01-02T04:15:18.504Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "epl-401878728",
+      "sport": "soccer",
+      "league": "АПЛ",
+      "match": "Брайтон — Манчестер Юнайтед",
+      "event_at": "2027-01-02T12:30:00Z",
+      "sources": [
+        "https://www.premierleague.com/en/match/2645378/brighton-and-hove-albion-vs-manchester-united"
+      ],
+      "path": "/matches/epl/401878728",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "laliga-401882754",
+      "sport": "soccer",
+      "league": "Ла Лига",
+      "match": "Эспаньол — Барселона",
+      "event_at": "2027-01-02T20:00:00Z",
+      "sources": [
+        "https://www.laliga.com/en-ES/clubs/rcd-espanyol/next-matches"
+      ],
+      "path": "/matches/laliga/401882754",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "ligue1-401876363",
+      "sport": "soccer",
+      "league": "Лига 1",
+      "match": "Монако — Ницца",
+      "event_at": "2027-01-02T20:00:00Z",
+      "sources": [
+        "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+      ],
+      "path": "/matches/ligue1/401876363",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "nhl-401893049",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Тампа-Бэй — Баффало",
+      "event_at": "2027-01-03T00:00:00Z",
+      "sources": [
+        "https://www.nhl.com/schedule"
+      ],
+      "path": "/matches/nhl/401893049",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "nhl-401893050",
+      "sport": "ice_hockey",
+      "league": "НХЛ",
+      "match": "Вашингтон — Оттава",
+      "event_at": "2027-01-03T00:00:00Z",
+      "sources": [
+        "https://www.nhl.com/capitals/news/caps-start-2027-saturday-vs-senators",
+        "https://www.nhl.com/schedule"
+      ],
+      "path": "/matches/nhl/401893050",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
+    },
+    {
+      "day": "2027-01-02",
+      "message_id": 423,
+      "published_at": "2027-01-02T06:05:42Z",
+      "id": "nba-401910248",
+      "sport": "basketball",
+      "league": "НБА",
+      "match": "Голден Стэйт — Бруклин",
+      "event_at": "2027-01-03T01:30:00Z",
+      "sources": [
+        "https://www.nba.com/warriors/game/0022600499-nets-vs-warriors-san-francisco-ca-01-02-2027/event-details"
+      ],
+      "path": "/matches/nba/401910248",
+      "reuse": true,
+      "sections": [],
+      "prediction": null,
+      "result": null,
+      "updated_at": "2027-01-02T06:05:42Z"
     }
   ]
 }
