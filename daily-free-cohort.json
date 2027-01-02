@@ -1,22 +1,94 @@
 {
   "version": 1,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "channel": "@tg8et",
-  "message_id": 422,
-  "published_at": "2027-01-01T06:00:19Z",
+  "message_id": 423,
+  "published_at": "2027-01-02T06:05:42Z",
   "events": [
     {
-      "id": "nhl-401893042",
-      "event_at": "2027-01-01T19:00:00Z",
-      "native": {
-        "fixture": "207091986",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "NSH Predators",
-        "away": "FLA Panthers",
-        "start": "2027-01-01T19:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
+      "id": "epl-401878728",
+      "event_at": "2027-01-02T12:30:00Z",
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "premier league",
+          "england premier league",
+          "epl",
+          "england - premier league",
+          "апл"
+        ],
+        "home": [
+          "brighton and hove albion",
+          "brighton & hove albion",
+          "brighton",
+          "брайтон"
+        ],
+        "away": [
+          "manchester united",
+          "man utd",
+          "man united",
+          "манчестер юнайтед"
+        ],
+        "source": "https://www.premierleague.com/en/match/2645378/brighton-and-hove-albion-vs-manchester-united"
+      }
+    },
+    {
+      "id": "laliga-401882754",
+      "event_at": "2027-01-02T20:00:00Z",
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "la liga",
+          "laliga",
+          "spain la liga",
+          "spain - la liga",
+          "ла лига"
+        ],
+        "home": [
+          "rcd espanyol",
+          "espanyol",
+          "espanyol barcelona",
+          "эспаньол"
+        ],
+        "away": [
+          "fc barcelona",
+          "barcelona",
+          "барселона"
+        ],
+        "source": "https://www.laliga.com/en-ES/clubs/rcd-espanyol/next-matches"
+      }
+    },
+    {
+      "id": "ligue1-401876363",
+      "event_at": "2027-01-02T20:00:00Z",
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "ligue 1",
+          "france ligue 1",
+          "france - ligue 1",
+          "лига 1"
+        ],
+        "home": [
+          "as monaco",
+          "monaco",
+          "монако"
+        ],
+        "away": [
+          "ogc nice",
+          "nice",
+          "ницца"
+        ],
+        "source": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+      }
+    },
+    {
+      "id": "nhl-401893049",
+      "event_at": "2027-01-03T00:00:00Z",
+      "native": null,
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -25,36 +97,30 @@
           "nhl usa"
         ],
         "home": [
-          "nashville predators",
-          "nsh predators",
-          "nashville",
-          "nsh",
-          "нэшвилл предаторз",
-          "нэшвилл"
+          "tampa bay lightning",
+          "tb lightning",
+          "tbl lightning",
+          "tampa bay",
+          "tb",
+          "tbl",
+          "тампа-бэй лайтнинг",
+          "тампа-бэй"
         ],
         "away": [
-          "florida panthers",
-          "fla panthers",
-          "florida",
-          "fla",
-          "флорида пантерз",
-          "флорида"
+          "buffalo sabres",
+          "buf sabres",
+          "buffalo",
+          "buf",
+          "баффало сэйбрз",
+          "баффало"
         ],
-        "source": "https://www.nhl.com/scores/2027-01-01"
+        "source": "https://www.nhl.com/schedule"
       }
     },
     {
-      "id": "nhl-401893043",
-      "event_at": "2027-01-01T20:00:00Z",
-      "native": {
-        "fixture": "207091989",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "CHI Blackhawks",
-        "away": "BOS Bruins",
-        "start": "2027-01-01T20:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
+      "id": "nhl-401893050",
+      "event_at": "2027-01-03T00:00:00Z",
+      "native": null,
       "identity": {
         "sport": "ice_hockey",
         "league": [
@@ -63,115 +129,30 @@
           "nhl usa"
         ],
         "home": [
-          "chicago blackhawks",
-          "chi blackhawks",
-          "chicago",
-          "chi",
-          "чикаго блэкхокс",
-          "чикаго"
-        ],
-        "away": [
-          "boston bruins",
-          "bos bruins",
-          "boston",
-          "bos",
-          "бостон брюинз",
-          "бостон"
-        ],
-        "source": "https://www.nhl.com/scores/2027-01-01"
-      }
-    },
-    {
-      "id": "nba-401910235",
-      "event_at": "2027-01-01T22:00:00Z",
-      "native": {
-        "fixture": "207094058",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "WAS Wizards",
-        "away": "SA Spurs",
-        "start": "2027-01-01T22:10:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "basketball",
-        "league": [
-          "nba",
-          "usa nba",
-          "nba usa"
-        ],
-        "home": [
-          "washington wizards",
-          "was wizards",
-          "wsh wizards",
+          "washington capitals",
+          "was capitals",
+          "wsh capitals",
           "washington",
           "was",
           "wsh",
-          "вашингтон уизардс",
+          "вашингтон кэпиталз",
           "вашингтон"
         ],
         "away": [
-          "san antonio spurs",
-          "sa spurs",
-          "sas spurs",
-          "san antonio",
-          "sas",
-          "сан антонио сперс",
-          "сан антонио"
+          "ottawa senators",
+          "ott senators",
+          "ottawa",
+          "ott",
+          "оттава сенаторз",
+          "оттава"
         ],
-        "source": "https://www.nba.com/wizards/game/0022600486-spurs-vs-wizards-washington-dc-01-01-2027/event-details"
+        "source": "https://www.nhl.com/capitals/news/caps-start-2027-saturday-vs-senators"
       }
     },
     {
-      "id": "nhl-401893046",
-      "event_at": "2027-01-01T23:00:00Z",
-      "native": {
-        "fixture": "207091999",
-        "sport": "ice_hockey",
-        "league": "NHL",
-        "home": "PIT Penguins",
-        "away": "MIN Wild",
-        "start": "2027-01-01T23:07:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "ice_hockey",
-        "league": [
-          "nhl",
-          "usa nhl",
-          "nhl usa"
-        ],
-        "home": [
-          "pittsburgh penguins",
-          "pit penguins",
-          "pittsburgh",
-          "pit",
-          "питтсбург пингвинз",
-          "питтсбург"
-        ],
-        "away": [
-          "minnesota wild",
-          "min wild",
-          "minnesota",
-          "min",
-          "миннесота уайлд",
-          "миннесота"
-        ],
-        "source": "https://www.nhl.com/scores/2027-01-01"
-      }
-    },
-    {
-      "id": "nba-401910238",
-      "event_at": "2027-01-02T01:00:00Z",
-      "native": {
-        "fixture": "207094068",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "MIL Bucks",
-        "away": "PHI 76ers",
-        "start": "2027-01-02T01:10:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
+      "id": "nba-401910248",
+      "event_at": "2027-01-03T01:30:00Z",
+      "native": null,
       "identity": {
         "sport": "basketball",
         "league": [
@@ -180,62 +161,25 @@
           "nba usa"
         ],
         "home": [
-          "milwaukee bucks",
-          "mil bucks",
-          "milwaukee",
-          "mil",
-          "милуоки бакс",
-          "милуоки"
+          "golden state warriors",
+          "gs warriors",
+          "gsw warriors",
+          "golden state",
+          "gsw",
+          "голден стэйт уорриорз",
+          "голден стэйт"
         ],
         "away": [
-          "philadelphia 76ers",
-          "phi 76ers",
-          "philadelphia sixers",
-          "phi sixers",
-          "philadelphia",
-          "phi",
-          "филадельфия 76ерс",
-          "филадельфия"
+          "brooklyn nets",
+          "bkn nets",
+          "brk nets",
+          "brooklyn",
+          "bkn",
+          "brk",
+          "бруклин нетс",
+          "бруклин"
         ],
-        "source": "https://www.nba.com/game/phi-vs-mil-0022600489"
-      }
-    },
-    {
-      "id": "nba-401910239",
-      "event_at": "2027-01-02T01:30:00Z",
-      "native": {
-        "fixture": "207094074",
-        "sport": "basketball",
-        "league": "NBA",
-        "home": "HOU Rockets",
-        "away": "DAL Mavericks",
-        "start": "2027-01-02T01:40:00.000Z",
-        "source": "https://moviodds.com/odds"
-      },
-      "identity": {
-        "sport": "basketball",
-        "league": [
-          "nba",
-          "usa nba",
-          "nba usa"
-        ],
-        "home": [
-          "houston rockets",
-          "hou rockets",
-          "houston",
-          "hou",
-          "хьюстон рокетс",
-          "хьюстон"
-        ],
-        "away": [
-          "dallas mavericks",
-          "dal mavericks",
-          "dallas",
-          "dal",
-          "даллас маверикс",
-          "даллас"
-        ],
-        "source": "https://www.nba.com/game/DAL-vs-HOU-0022600490"
+        "source": "https://www.nba.com/warriors/game/0022600499-nets-vs-warriors-san-francisco-ca-01-02-2027/event-details"
       }
     }
   ]
