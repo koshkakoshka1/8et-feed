@@ -1,78 +1,74 @@
 {
   "version": 1,
-  "day": "2027-01-01",
-  "verified_at": "2027-01-01T05:33:00Z",
+  "day": "2027-01-02",
+  "verified_at": "2027-01-02T05:32:00Z",
   "agenda_only": true,
   "events": [
     {
-      "id": "nhl-401893042",
+      "id": "epl-401878728",
+      "sport": "soccer",
+      "league": "АПЛ",
+      "match": "Брайтон — Манчестер Юнайтед",
+      "event_at": "2027-01-02T12:30:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.premierleague.com/en/match/2645378/brighton-and-hove-albion-vs-manchester-united"
+      ]
+    },
+    {
+      "id": "laliga-401882754",
+      "sport": "soccer",
+      "league": "Ла Лига",
+      "match": "Эспаньол — Барселона",
+      "event_at": "2027-01-02T20:00:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://www.laliga.com/en-ES/clubs/rcd-espanyol/next-matches"
+      ]
+    },
+    {
+      "id": "ligue1-401876363",
+      "sport": "soccer",
+      "league": "Лига 1",
+      "match": "Монако — Ницца",
+      "event_at": "2027-01-02T20:00:00Z",
+      "status": "UPCOMING",
+      "sources": [
+        "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+      ]
+    },
+    {
+      "id": "nhl-401893049",
       "sport": "ice_hockey",
       "league": "НХЛ",
-      "match": "Нэшвилл — Флорида",
-      "event_at": "2027-01-01T19:00:00Z",
+      "match": "Тампа-Бэй — Баффало",
+      "event_at": "2027-01-03T00:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nhl.com/scores/2027-01-01",
-        "https://www.nhl.com/panthers/player/matthew-tkachuk-8479314/home"
+        "https://www.nhl.com/schedule"
       ]
     },
     {
-      "id": "nhl-401893043",
+      "id": "nhl-401893050",
       "sport": "ice_hockey",
       "league": "НХЛ",
-      "match": "Чикаго — Бостон",
-      "event_at": "2027-01-01T20:00:00Z",
+      "match": "Вашингтон — Оттава",
+      "event_at": "2027-01-03T00:00:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nhl.com/scores/2027-01-01",
-        "https://www.nhl.com/blackhawks/player/roman-kantserov-8484390/home"
+        "https://www.nhl.com/capitals/news/caps-start-2027-saturday-vs-senators",
+        "https://www.nhl.com/schedule"
       ]
     },
     {
-      "id": "nba-401910235",
+      "id": "nba-401910248",
       "sport": "basketball",
       "league": "НБА",
-      "match": "Вашингтон — Сан-Антонио",
-      "event_at": "2027-01-01T22:00:00Z",
+      "match": "Голден Стэйт — Бруклин",
+      "event_at": "2027-01-03T01:30:00Z",
       "status": "UPCOMING",
       "sources": [
-        "https://www.nba.com/wizards/game/0022600486-spurs-vs-wizards-washington-dc-01-01-2027/event-details"
-      ]
-    },
-    {
-      "id": "nhl-401893046",
-      "sport": "ice_hockey",
-      "league": "НХЛ",
-      "match": "Питтсбург — Миннесота",
-      "event_at": "2027-01-01T23:00:00Z",
-      "status": "UPCOMING",
-      "sources": [
-        "https://www.nhl.com/scores/2027-01-01",
-        "https://www.nhl.com/penguins/tickets/single-game-tickets"
-      ]
-    },
-    {
-      "id": "nba-401910238",
-      "sport": "basketball",
-      "league": "НБА",
-      "match": "Милуоки — Филадельфия",
-      "event_at": "2027-01-02T01:00:00Z",
-      "status": "UPCOMING",
-      "sources": [
-        "https://www.nba.com/game/phi-vs-mil-0022600489",
-        "https://www.nba.com/sixers/schedule"
-      ]
-    },
-    {
-      "id": "nba-401910239",
-      "sport": "basketball",
-      "league": "НБА",
-      "match": "Хьюстон — Даллас",
-      "event_at": "2027-01-02T01:30:00Z",
-      "status": "UPCOMING",
-      "sources": [
-        "https://www.nba.com/game/DAL-vs-HOU-0022600490",
-        "https://www.nba.com/mavs/game/0022600490-mavericks-vs-rockets-houston-tx-01-01-2027"
+        "https://www.nba.com/warriors/game/0022600499-nets-vs-warriors-san-francisco-ca-01-02-2027/event-details"
       ]
     }
   ]
