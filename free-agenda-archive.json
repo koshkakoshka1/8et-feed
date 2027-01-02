@@ -606,9 +606,17 @@
       "path": "/matches/ligue1/401876363",
       "reuse": true,
       "sections": [],
-      "prediction": null,
+      "prediction": {
+        "source_id": "PRE:7147",
+        "published_at": "2027-01-02T12:01:01.000Z",
+        "market": "Исход — основное время",
+        "selection": "Monaco",
+        "odds": 2,
+        "visibility": "FREE_SENT",
+        "status": "OPEN"
+      },
       "result": null,
-      "updated_at": "2027-01-02T06:05:42Z"
+      "updated_at": "2027-01-02T12:05:40.529Z"
     },
     {
       "day": "2027-01-02",
