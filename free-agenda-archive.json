@@ -399,10 +399,15 @@
         "market": "Тотал шайб — с учётом ОТ",
         "selection": "Больше 6.5",
         "odds": 2.09,
-        "status": "OPEN"
+        "status": "WIN",
+        "settled_at": "2027-01-02T07:40:20Z"
       },
-      "result": null,
-      "updated_at": "2027-01-01T23:45:18.514Z"
+      "result": {
+        "text": "4:3 после буллитов (3:3 после основного времени и ОТ)",
+        "source": "https://www.nhl.com/scores/htmlreports/20262027/GS020650.HTM",
+        "verified_at": "2027-01-02T07:49:57Z"
+      },
+      "updated_at": "2027-01-02T07:49:57Z"
     },
     {
       "day": "2027-01-01",
