@@ -8,17 +8,77 @@
     {
       "id": "epl-401878728",
       "event_at": "2027-01-02T12:30:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "england premier league"
+        ],
+        "home": [
+          "brighton and hove albion",
+          "brighton hove albion",
+          "brighton",
+          "brighton hove",
+          "брайтон энд хоув альбион",
+          "брайтон"
+        ],
+        "away": [
+          "manchester united",
+          "man utd",
+          "man united",
+          "manchester utd",
+          "манчестер юнайтед"
+        ],
+        "source": "https://www.premierleague.com/en/match/2645378/brighton-and-hove-albion-vs-manchester-united"
+      }
     },
     {
       "id": "laliga-401882754",
       "event_at": "2027-01-02T20:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "spain la liga"
+        ],
+        "home": [
+          "rcd espanyol",
+          "espanyol",
+          "espanyol barcelona",
+          "rcd espanyol de barcelona",
+          "эспаньол"
+        ],
+        "away": [
+          "fc barcelona",
+          "barcelona",
+          "барселона"
+        ],
+        "source": "https://www.laliga.com/en-ES/clubs/rcd-espanyol/next-matches"
+      }
     },
     {
       "id": "ligue1-401876363",
       "event_at": "2027-01-02T20:00:00Z",
-      "native": null
+      "native": null,
+      "identity": {
+        "sport": "soccer",
+        "league": [
+          "france ligue 1"
+        ],
+        "home": [
+          "as monaco",
+          "monaco",
+          "as monaco fc",
+          "монако"
+        ],
+        "away": [
+          "ogc nice",
+          "nice",
+          "ogc nice cote d azur",
+          "ницца"
+        ],
+        "source": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+      }
     },
     {
       "id": "nhl-401893049",
